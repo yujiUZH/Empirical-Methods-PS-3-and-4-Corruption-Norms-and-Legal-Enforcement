@@ -1,8 +1,8 @@
-# Empirical-Methods-PS-3-and-4-Replication-of-Fisman-&-Miguel-(2007)
+# Replication of Fisman & Miguel (2007)
 
 Replication package for Problem Set 3, Empirical Methods (22MO0010), University of Zurich, HS 2026.
 
-**Group:** [Victor Malic 25747874, Luca Müller 22701445, Tim Korte 21724190, Yuji Rist 20735767]
+**Group:** [Name (Student ID)], [Name (Student ID)], [Name (Student ID)], [Name (Student ID)]
 
 We replicate the main results of Fisman, R. and Miguel, E. (2007), "Corruption, Norms, and Legal Enforcement: Evidence from Diplomatic Parking Tickets", *Journal of Political Economy* 115(6): 1020–1048.
 
