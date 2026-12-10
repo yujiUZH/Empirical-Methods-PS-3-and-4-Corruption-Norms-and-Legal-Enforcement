@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>When nobody can punish you: Diplomatic parking and corruption</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+<header class="site-nav">
+  <a class="brand" href="#top">UZH · Empirical Methods</a>
+  <nav aria-label="Page sections"><a href="#summary">The study</a><a href="#explore">Explore the globe</a><a href="#evidence">Before &amp; after</a><a href="#regression">Regression</a><a href="#exam">Exam questions</a><a href="#sources">Sources</a></nav>
+</header>
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div><div class="eyebrow">Observed acts of daily corruption · New York City</div>
+    <h1 id="hero-title">What happens when nobody can punish you?</h1>
+    <p>Explore corruption, social norms and legal enforcement through diplomatic parking violations in New York City.</p>
+    <a href="#explore">Explore the globe ↓</a>
+    <div class="byline">Based on research by Raymond Fisman and Edward Miguel (2007).</div>
+  </div>
+  <svg class="hero-art" viewBox="0 0 360 330" role="img" aria-label="Stylized Manhattan skyline, parked car and parking ticket">
+    <defs><pattern id="windows" width="20" height="23" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="8" height="12" rx="1" fill="#7c9da6" opacity=".45"/></pattern></defs>
+    <circle cx="192" cy="133" r="112" fill="#234451"/>
+    <g fill="#345765"><path d="M20 246V121h48v125M83 246V74h55v172M151 246V35h45v211M210 246V96h48v150M272 246V137h52v109"/><path d="M168 35V17h11v18" stroke="#345765" stroke-width="3"/></g>
+    <g fill="url(#windows)"><path d="M20 246V121h48v125M83 246V74h55v172M151 246V35h45v211M210 246V96h48v150M272 246V137h52v109"/></g>
+    <path d="M0 247H360" stroke="#8eabb4" stroke-width="2"/><path d="M10 306H350" stroke="#64818b" stroke-width="2" stroke-dasharray="16 12"/>
+    <g transform="translate(32 194)"><path d="M11 58l9-25 37-7 22-29h80l30 30 29 8 8 23v18H4V64z" fill="#c0d6d9" stroke="#142b38" stroke-width="3"/><path d="M87 4h66l23 25H67z" fill="#456a78"/><path d="M118 4v25" stroke="#c0d6d9" stroke-width="3"/><rect x="23" y="54" width="27" height="7" rx="3" fill="#e8c97b"/><rect x="180" y="54" width="23" height="7" rx="3" fill="#b44141"/><circle cx="47" cy="75" r="15" fill="#142b38" stroke="#a2bdc4" stroke-width="5"/><circle cx="181" cy="75" r="15" fill="#142b38" stroke="#a2bdc4" stroke-width="5"/></g>
+    <g transform="translate(251 61) rotate(10)"><rect width="76" height="109" rx="5" fill="#f6f4ef"/><path d="M13 36h50M13 49h50M13 62h30M13 86h50" stroke="#9dabae" stroke-width="3"/><text x="38" y="21" text-anchor="middle" font-size="10" font-weight="bold" fill="#142b38">PARKING</text><text x="38" y="98" text-anchor="middle" font-size="10" font-weight="bold" fill="#b44141">VIOLATION</text></g>
+  </svg>
+</section>
+<section class="card summary" id="summary" aria-labelledby="summary-title">
+  <div class="eyebrow">01 / The research question</div>
+  <h2 class="section-heading" id="summary-title">One city. Different cultures. The same rules.</h2>
+  <div class="summary-copy"><p>Why do people follow rules when there is little risk of punishment? Fisman and Miguel investigate whether behaviour is shaped by social norms or by the consequences of breaking the law. Their setting is unusually revealing: United Nations diplomats in Manhattan could largely avoid parking fines because of diplomatic immunity.</p>
+  <p>Before November 2002, diplomats from countries with higher measured corruption tended to accumulate more unpaid parking violations, despite operating in the same city. Then enforcement changed: vehicles with repeated unpaid violations could lose their diplomatic licence plates. Parking violations dropped dramatically.</p>
+  <p>The study suggests that both social norms and credible enforcement matter, with enforcement particularly influential in this setting. The relationship with home-country corruption is not, on its own, proof of causation. Our 149-country dataset lets you explore these patterns and compare behaviour before and after the policy change.</p></div>
+  <div class="metrics" aria-label="Key figures">
+    <div class="metric"><strong>149</strong><span>Countries in our replication dataset</span></div>
+    <div class="metric"><strong>2002</strong><span>Stronger enforcement introduced in November</span></div>
+    <div class="metric"><strong>≈98%</strong><span>Fall in violations reported by the original study</span></div>
+  </div>
+  <div class="stages">
+    <article class="stage"><span class="step" aria-hidden="true">01</span><h3>A world with little enforcement</h3><p>Diplomatic immunity largely protected diplomats from the consequences of unpaid parking tickets.</p></article>
+    <article class="stage"><span class="step" aria-hidden="true">02</span><h3>Different countries, different behaviour</h3><p>Home-country corruption scores were associated with the frequency of unpaid parking violations.</p></article>
+    <article class="stage"><span class="step" aria-hidden="true">03</span><h3>When enforcement begins</h3><p>The threat of losing diplomatic licence plates changed incentives, and violations fell sharply.</p></article>
+  </div>
+</section>
+<section class="explore-heading" id="explore" aria-labelledby="explore-title">
+  <h2 class="section-heading" id="explore-title">Do social norms travel across borders?</h2>
+  <p>Choose a data layer, select a continent, then tap a country to compare violations before and after enforcement. Countries represent diplomats’ home countries; all tickets were issued in New York.</p>
+</section>
+<div class="grid">
+  <section class="card">
+    <div class="globe-wrap" id="globeWrap"><canvas id="globe" width="720" height="720" aria-label="Rotating interactive globe"></canvas><div class="globe-view-controls" role="group" aria-label="Globe view controls">
+      <button id="pause" type="button" aria-label="Pause rotation" title="Pause rotation">
+        <svg id="pauseIcon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></svg>
+        <svg id="playIcon" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M7 4v16l13-8z"/></svg>
+      </button>
+      <button id="reset" type="button" aria-label="Reset globe view" title="Reset globe view">Reset</button>
+    </div><div id="globeTooltip" class="globe-tooltip" role="tooltip" hidden></div></div>
+    <div class="continent-hint">
+      <span class="continent-badge" id="continentStatus">Hover a continent</span><span class="continent-badge" id="zoomStatus">100%</span><span class="continent-badge" id="actionStatus">Ready</span>
+      <span>Tap or click a continent to rotate and zoom until it fills most of the viewing window.</span>
+    </div>
+    <div class="controls">
+      <button id="parkingLayer" class="active">Parking violations</button>
+      <button id="corruptionLayer">Corruption level</button>
+    </div>
+    <div class="legend">
+      <strong id="legendTitle">Before enforcement · unpaid violations per diplomat per year</strong>
+      <div id="legendBar" class="bar" style="opacity:1"></div>
+      <p class="small">Grey = no data. Parking uses a continuous logarithmic color scale, fixed across both periods.</p><div id="legendLabels" class="labels"><span>0</span><span>3.0</span><span>14.8</span><span>61.9</span><span>249.4</span></div>
+    </div>
+  </section>
+
+  <aside class="card">
+    <label for="countryPicker"><strong>Find a country</strong></label>
+    <select id="countryPicker"><option value="">Choose a country or territory</option></select>
+    <p class="small">Use the country list for tiny islands or countries outside the visible globe. Serbia and Montenegro share one historical mission observation.</p>
+      <div class="pills" role="group" aria-label="Globe enforcement period">
+        <button id="pre" class="active" aria-pressed="true">Before enforcement</button>
+        <button id="post" aria-pressed="false">After enforcement</button>
+      </div>
+    <div id="empty" class="empty">
+      <h2>Select a country</h2>
+      <p>Click the globe. Countries in the replication dataset show before/after statistics. Other map territories display an explicit no-data message.</p>
+      <div class="note">All tickets were issued in New York. Countries on the globe represent diplomats' home countries, not the geographic location of the tickets.</div>
+    </div>
+    <div id="detail" hidden aria-live="polite">
+      <span class="badge">Country detail</span>
+      <h2 id="name"></h2>
+
+      <div class="stats">
+        <div class="stat"><div id="pc" class="v">N/A</div><div class="l">Unpaid violations per diplomat per year</div></div>
+        <div class="stat"><div id="all" class="v">N/A</div><div class="l">Total unpaid violations</div></div>
+        <div class="stat"><div id="corr" class="v">N/A</div><div class="l">Corruption index</div></div>
+        <div class="stat"><div id="chg" class="v">N/A</div><div class="l">Post-enforcement change (%)</div></div>
+      </div>
+      <p id="msg" class="small"></p>
+      <section id="countryComparison" class="country-comparison" hidden aria-labelledby="countryComparisonTitle">
+        <h3 id="countryComparisonTitle">Main finding</h3>
+        <p id="countryFinding" class="country-finding"></p>
+        <h3>Before and after enforcement</h3>
+        <p class="small">Annual unpaid violations per diplomat</p>
+        <div class="country-legend"><span>Selected country</span><span>Sample average</span></div>
+        <div class="country-plot" role="group" aria-label="Before and after comparison">
+          <div class="country-y-axis" aria-hidden="true"><span id="countryAxisMax"></span><span id="countryAxisMid"></span><span>0</span></div>
+          <div class="country-bars">
+<div class="country-group" role="group" aria-label="Before enforcement"><div class="country-column" id="countryBarBefore" role="img" aria-label="Selected country"><strong id="countryValueBefore"></strong></div><div class="country-column average" id="countryBarMeanBefore" role="img" aria-label="Sample average"><strong id="countryValueMeanBefore"></strong></div></div>
+<div class="country-group" role="group" aria-label="After enforcement"><div class="country-column" id="countryBarAfter" role="img" aria-label="Selected country"><strong id="countryValueAfter"></strong></div><div class="country-column average" id="countryBarMeanAfter" role="img" aria-label="Sample average"><strong id="countryValueMeanAfter"></strong></div></div>
+
+          </div>
+          <div class="country-x-axis"><span>Before enforcement</span><span>After enforcement</span></div>
+        </div>
+      </section>
+
+    </div>
+  </aside>
+</div>
+
+<section class="card summary chart-section research-panel" id="evidence" aria-labelledby="chart-title">
+<div class="eyebrow">02 / Compare the outcomes</div>
+<h2 class="section-heading" id="chart-title">What changes when enforcement begins?</h2>
+<p class="small">Each point is a country or historical diplomatic mission. Switch periods to see how the relationship between corruption and parking violations changes. The axes stay fixed, so the two periods can be compared directly.</p>
+<div class="card">
+<div class="chart-toolbar" role="group" id="chartPeriods" aria-label="Enforcement period"><button type="button" data-chart-period="pre" aria-pressed="true" class="active">Before enforcement</button><button type="button" data-chart-period="post" aria-pressed="false">After enforcement</button></div>
+<div class="chart-toolbar" role="group" aria-label="Regression overlays">
+<button type="button" id="quadraticToggle" aria-pressed="true" class="active">Curved trend</button>
+<button type="button" id="olsToggle" aria-pressed="false">OLS regression line</button>
+</div>
+<div class="chart-layout">
+<div>
+<svg id="evidencePlot" class="chart-plot" viewBox="0 0 620 380" role="group" aria-label="Scatter plot of corruption and annual unpaid violations per diplomat"></svg>
+<div class="chart-key"><span><i class="chart-dot"></i> Country / mission</span><span id="quadraticKey"><i class="chart-line"></i> Quadratic fitted trend</span><span id="olsKey" hidden><i class="chart-ols-line"></i> Linear OLS fit</span></div>
+<p class="small">Vertical scale: log(1 + annual unpaid violations per diplomat), as in our PS3 replication. A log scale makes large differences easier to compare.</p>
+</div>
+<div class="chart-side" aria-live="polite">
+<label for="chartCountry"><strong style="font-size:1rem">Inspect a country</strong></label><select id="chartCountry"><option value="">Choose a country</option></select>
+<div><span class="small">Countries / missions</span><strong id="chartCount">149</strong></div>
+<div><span class="small">Mean annual violations per diplomat</span><strong id="chartMean"></strong></div>
+<div id="olsStats" hidden class="small" aria-live="polite"></div>
+<div id="chartSelection" class="small">Tap a point or choose a country to view its values.</div>
+</div>
+</div>
+<div class="reg-insight" id="chartInterpretation" aria-live="polite"></div>
+<p class="small">Source: PS3 Main_Results.R, Figures 2 and 3; parking-data_jun07(1).csv. Annual counts divided by mission staff; equal weight per country. The curved trend and straight OLS line use the same log outcome and sample, fitted separately by period. The straight line is a simple bivariate regression, not the controlled specifications in the regression table. Neither fit establishes causality.</p>
+</div>
+</section>
+<section class="card summary regression-section research-panel" id="regression" aria-labelledby="reg-title">
+<div class="eyebrow">03 / Test the explanation</div>
+<h2 class="section-heading" id="reg-title">Does corruption explain the differences?</h2>
+<p class="small">Switch between specifications from our PS3 replication. Does the relationship survive when we take national income and geographic differences into account?</p>
+<div class="card">
+<div id="regModels" class="reg-models" role="group" aria-label="Select regression specification"><button type="button" data-model="nb1" aria-pressed="true" class="active">Basic comparison</button><button type="button" data-model="nb2" aria-pressed="false" class="">National income</button><button type="button" data-model="nb3" aria-pressed="false" class="">World regions</button><button type="button" data-model="nb5" aria-pressed="false" class="">Did the corruption gap change after 2002?</button><button type="button" data-model="ols5" aria-pressed="false" class="">Check: log scale</button><button type="button" data-model="ols6" aria-pressed="false" class="">Check: raw ticket counts</button></div>
+<div aria-live="polite">
+<h3 id="regModelTitle">Basic comparison</h3>
+<p id="regDescription" class="small"></p>
+<p id="regReference" class="small"></p>
+<div class="reg-meta"><span id="regMethod"></span><span id="regN"></span><span id="regFit"></span></div>
+<p class="small" id="regOutcome"></p>
+<div class="reg-table-wrap"><table class="reg-table"><thead><tr><th scope="col">Variable</th><th scope="col">Estimate</th><th scope="col">Clustered SE</th><th scope="col">95% CI*</th></tr></thead><tbody id="regRows"></tbody></table></div>
+<div class="reg-insight" id="regInterpretation"></div>
+<p class="small">One unit is about one standard deviation, roughly the gap between Slovakia (0.08) and Nigeria (1.01).</p>
+<div class="reg-compare"><article><span class="small">Corruption coefficient</span><strong id="regCorruption"></strong><span class="small" id="regCorruptionComparison"></span></article><article><span class="small">Enforcement coefficient</span><strong id="regEnforcement"></strong><span class="small" id="regEnforcementComparison"></span></article></div>
+</div>
+<details style="margin-top:18px"><summary><strong>How to read this table</strong></summary><p class="small">A coefficient is an estimated relationship, holding the other included variables fixed. Standard errors measure uncertainty; they are clustered by country because the same country is observed twice. *Intervals use the normal approximation (estimate ± 1.96 × standard error). Negative-binomial estimates are on the log-expected-count scale; OLS log estimates relate to log(1 + annualized tickets), and OLS levels estimates are ticket counts. These scales are not directly comparable. The interaction model allows corruption's association to change after enforcement.</p></details>
+<p class="small">Source: PS3 replication, Corruption.knit.pdf (Table 3 columns 1, 2, 3, 5; reported to three decimals) and Main_Results.R (Table 4 columns 5 and 6; recomputed with the same country-clustered covariance). Regression sample: 149 countries, 298 observations from parking-data_jun07(1).csv. The globe uses the same replication sample. Associations alone do not establish causation.</p>
+</div></section>
+
+<section class="card summary exam-section research-panel" id="exam" aria-labelledby="exam-title">
+<div class="eyebrow">04 / Test your understanding</div>
+<h2 class="section-heading" id="exam-title">Can you defend the evidence?</h2>
+<p class="small">Three exam-style questions based on Fisman and Miguel (2007) and our replication. Use the chart and regression table above, attempt each question, then reveal the model answer.</p>
+<div class="exam-grid">
+<article class="card exam-card">
+<div class="exam-tags"><span class="exam-level">01 · Foundation</span><span class="small">Coefficient interpretation &amp; inference · 4 points</span></div>
+<h3>Is the corruption coefficient statistically significant?</h3>
+<p>In the <a href="#regression">regression table</a>, select “Check: raw ticket counts” (Table 4, column 6). The corruption coefficient is 123.850 and its country-clustered standard error is 72.331.</p>
+<ol type="a"><li>Interpret the coefficient, holding the other regressors fixed. (2 points)</li><li>Test H₀: β = 0 against H₁: β ≠ 0 at the 5% level, using the large-sample critical value 1.96. Does your result establish causality? (2 points)</li></ol>
+<details><summary>Reveal model answer</summary><div class="exam-answer">
+<p><strong>a.</strong> A one-unit higher home-country corruption index is associated with approximately 123.85 additional unpaid parking tickets per mission in the observed period, holding enforcement status, mission size and log GDP per capita constant. One unit is about one standard deviation, roughly the gap between Slovakia (0.08) and Nigeria (1.01).</p>
+<p><strong>b.</strong> The test statistic is:</p><p class="exam-formula">t = 123.850 / 72.331 ≈ 1.71</p>
+<p>Since |t| &lt; 1.96, we fail to reject H₀ at the 5% level. The approximate 95% confidence interval is [−17.92, 265.62]. This does not prove that the coefficient is zero, and statistical significance alone would not establish a causal effect. Note that the two periods have different lengths in this levels specification.</p>
+</div></details>
+</article>
+<article class="card exam-card">
+<div class="exam-tags"><span class="exam-level medium">02 · Intermediate</span><span class="small">CLRM &amp; omitted variable bias · 6 points</span></div>
+<h3>What if diplomats face different consequences at home?</h3>
+<p>Consider a simplified pre-enforcement OLS regression of annual unpaid tickets per diplomat (Y) on the home-country corruption index (C). Suppose the true model also includes the strictness of disciplinary sanctions imposed by the home government (S), but S is unavailable in the data.</p>
+<p>Assume that stricter sanctions reduce unpaid tickets (γ &lt; 0) and that more corrupt countries tend to impose weaker sanctions (Cov(C,S) &lt; 0).</p>
+<ol type="a"><li>Which zero-conditional-mean assumption is violated when S is omitted, given these assumptions? Explain. (3 points)</li><li>Derive the direction of omitted variable bias in the estimated corruption coefficient. Can it be interpreted causally? (3 points)</li></ol>
+<details><summary>Reveal model answer</summary><div class="exam-answer">
+<p><strong>a.</strong> The true model is Y = α + βC + γS + u, with E[u | C,S] = 0. Omitting S puts γS into the error term. Since sanctions are correlated with corruption, the new error has a conditional mean that varies with C. Thus E[ε | C] = 0 fails (CLRM exogeneity / zero conditional mean).</p>
+<p><strong>b.</strong> In the simplified regression the slope converges to:</p><p class="exam-formula">plim <span class="beta-hat" role="math" aria-label="beta hat">β<span class="beta-accent" aria-hidden="true"></span></span> = β + γ × Cov(C,S) / Var(C)</p>
+<p>Both γ and Cov(C,S) are negative, while Var(C) is positive. The bias is therefore positive: the estimated coefficient overstates β. It cannot be given a causal interpretation under these assumptions. This is a hypothetical mechanism, not a finding that such sanctions actually explain the paper's results.</p>
+</div></details>
+</article>
+<article class="card exam-card">
+<div class="exam-tags"><span class="exam-level hard">03 · Advanced</span><span class="small">Causal identification &amp; model specification · 8 points</span></div>
+<h3>Did enforcement cause the decline?</h3>
+<p>Switch the <a href="#evidence">scatter plot</a> between the two periods. All diplomatic missions became subject to the new enforcement policy in November 2002. The decline is striking, but there is no untreated mission in our dataset.</p>
+<ol type="a"><li>Explain why a simple before–after comparison cannot, by itself, identify the causal effect of enforcement. Give one plausible confounder. (3 points)</li><li>Propose an alternative empirical strategy using additional data. Write its regression equation, identify the coefficient of interest, and state the key identifying assumption. (3 points)</li><li>Would country fixed effects alone solve the problem? What happens to the time-invariant corruption index in such a model? (2 points)</li></ol>
+<details><summary>Reveal model answer</summary><div class="exam-answer">
+<p><strong>a.</strong> The post indicator captures enforcement and any other contemporaneous changes: for example, a change in parking demand or travel patterns across New York. The unobserved counterfactual (what would have happened without enforcement) is missing. The chart is descriptive; annualization makes periods comparable but does not remove confounding.</p>
+<p><strong>b.</strong> Obtain comparable repeated measurements for New York diplomats and diplomats in a comparison city where diplomatic parking enforcement rules did not change at that time (a proposed comparison group, whose eligibility must be verified). Use a consistent outcome definition and exposure period. Estimate a difference-in-differences model:</p>
+<p class="exam-formula">Y<sub>it</sub> = α + βD<sub>i</sub> + λPost<sub>t</sub> + δ(D<sub>i</sub> × Post<sub>t</sub>) + ε<sub>it</sub></p>
+<p>D = 1 for diplomats subject to the new policy; Post = 1 after enforcement. δ measures the differential change in annual unpaid tickets per diplomat. Identification requires parallel trends in the absence of enforcement, no anticipation, no spillovers to the comparison group and no differential contemporaneous shocks. Multiple pre-policy periods would help assess the plausibility of parallel trends; they cannot prove the assumption. The current dataset lacks the necessary comparison group.</p>
+<p><strong>c.</strong> Country fixed effects remove time-invariant country differences but not common time-varying shocks. With all missions treated at the same time, the enforcement indicator is perfectly collinear with a post-period time fixed effect. In addition, the time-invariant corruption index is absorbed by country fixed effects, so its level coefficient cannot be separately estimated. A corruption × post interaction can still vary over time, but is not automatically causal.</p>
+</div></details>
+</article>
+</div></section>
+
+<footer class="card summary source-footer research-panel" id="sources"><strong>Behind the research</strong><br>Fisman, R., &amp; Miguel, E. (2007). Corruption, Norms, and Legal Enforcement: Evidence from Diplomatic Parking Tickets. <em>Journal of Political Economy</em>, 115(6), 1020–1048. See the original study for the approximately 98% decline (Figure 1). Country values: <code>parking-data_jun07(1).csv</code>, 149 countries, 298 observations. The geographic boundaries are simplified for display; Bahrain, Comoros, Mauritius and Singapore use Natural Earth 1:50m country polygons.</footer>
+</main>
+
+
+
+
+<script src="assets/data.js"></script>
+<script src="assets/globe.js"></script>
+<script src="assets/regression.js"></script>
+<script src="assets/scatter.js"></script>
+</body>
+</html>
