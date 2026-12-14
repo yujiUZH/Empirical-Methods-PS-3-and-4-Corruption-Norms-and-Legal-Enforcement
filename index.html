@@ -141,7 +141,7 @@
 </div>
 </div>
 <div class="reg-insight" id="chartInterpretation" aria-live="polite"></div>
-<p class="small">Source: PS3 Main_Results.R, Figures 2 and 3; parking-data_jun07(1).csv. Annual counts divided by mission staff; equal weight per country. The curved trend and straight OLS line use the same log outcome and sample, fitted separately by period. The straight line is a simple bivariate regression, not the controlled specifications in the regression table. Neither fit establishes causality.</p>
+<p class="small">Source: replicate_fisman_miguel_2007.R, Figures 2 and 3; parking-data_jun07.csv. Annual counts divided by mission staff; equal weight per country. The curved trend and straight OLS line use the same log outcome and sample, fitted separately by period. The straight line is a simple bivariate regression, not the controlled specifications in the regression table. Neither fit establishes causality.</p>
 </div>
 </section>
 <section class="card summary regression-section research-panel" id="regression" aria-labelledby="reg-title">
@@ -161,7 +161,7 @@
 <div class="reg-compare"><article><span class="small">Corruption coefficient</span><strong id="regCorruption"></strong><span class="small" id="regCorruptionComparison"></span></article><article><span class="small">Enforcement coefficient</span><strong id="regEnforcement"></strong><span class="small" id="regEnforcementComparison"></span></article></div>
 </div>
 <details style="margin-top:18px"><summary><strong>How to read this table</strong></summary><p class="small">A coefficient is an estimated relationship, holding the other included variables fixed. Standard errors measure uncertainty; they are clustered by country because the same country is observed twice. *Intervals use the normal approximation (estimate ± 1.96 × standard error). Negative-binomial estimates are on the log-expected-count scale; OLS log estimates relate to log(1 + annualized tickets), and OLS levels estimates are ticket counts. These scales are not directly comparable. The interaction model allows corruption's association to change after enforcement.</p></details>
-<p class="small">Source: PS3 replication, Corruption.knit.pdf (Table 3 columns 1, 2, 3, 5; reported to three decimals) and Main_Results.R (Table 4 columns 5 and 6; recomputed with the same country-clustered covariance). Regression sample: 149 countries, 298 observations from parking-data_jun07(1).csv. The globe uses the same replication sample. Associations alone do not establish causation.</p>
+<p class="small">Source: PS3 replication, Corruption.knit.pdf (Table 3 columns 1, 2, 3, 5; reported to three decimals) and Main_Results.R (Table 4 columns 5 and 6; recomputed with the same country-clustered covariance). Regression sample: 149 countries, 298 observations from parking-data_jun07.csv. The globe uses the same replication sample. Associations alone do not establish causation.</p>
 </div></section>
 
 <section class="card summary exam-section research-panel" id="exam" aria-labelledby="exam-title">
@@ -206,7 +206,7 @@
 </article>
 </div></section>
 
-<footer class="card summary source-footer research-panel" id="sources"><strong>Behind the research</strong><br>Fisman, R., &amp; Miguel, E. (2007). Corruption, Norms, and Legal Enforcement: Evidence from Diplomatic Parking Tickets. <em>Journal of Political Economy</em>, 115(6), 1020–1048. See the original study for the approximately 98% decline (Figure 1). Country values: <code>parking-data_jun07(1).csv</code>, 149 countries, 298 observations. The geographic boundaries are simplified for display; Bahrain, Comoros, Mauritius and Singapore use Natural Earth 1:50m country polygons.</footer>
+<footer class="card summary source-footer research-panel" id="sources"><strong>Behind the research</strong><br>Fisman, R., &amp; Miguel, E. (2007). Corruption, Norms, and Legal Enforcement: Evidence from Diplomatic Parking Tickets. <em>Journal of Political Economy</em>, 115(6), 1020–1048. See the original study for the approximately 98% decline (Figure 1). Country values: <code>parking-data_jun07.csv</code>, 149 countries, 298 observations. The geographic boundaries are simplified for display; Bahrain, Comoros, Mauritius and Singapore use Natural Earth 1:50m country polygons.</footer>
 </main>
 
 
