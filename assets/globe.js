@@ -632,7 +632,7 @@ function showCountry(name){
   renderCountryComparison(d);
   if(!d){
     ["pc","all","corr","chg"].forEach(id=>document.getElementById(id).textContent="N/A");
-    document.getElementById("msg").textContent="No observation for this country or territory in parking-data_jun07(1).csv. Missing data does not mean zero violations.";
+    document.getElementById("msg").textContent="No observation for this country or territory in parking-data_jun07.csv. Missing data does not mean zero violations.";
     return;
   }
   const q=d[period],pct=d.pre.violPc>0?(d.post.violPc-d.pre.violPc)/d.pre.violPc*100:null;
@@ -640,7 +640,7 @@ function showCountry(name){
   document.getElementById("all").textContent=q.violAll.toLocaleString("en-US");
   document.getElementById("corr").textContent=d.corruption.toLocaleString("en-US",{maximumFractionDigits:2});
   document.getElementById("chg").textContent=pct===null?"N/A":pct.toFixed(1)+"%";
-  document.getElementById("msg").textContent=(period==="pre"?"Pre-enforcement observation.":"Post-enforcement observation.")+" Source: parking-data_jun07(1).csv ("+d.sourceCode+")."+(pct===null?" Percentage change undefined because the baseline is zero.":"")+(mapNames.has(name)?"":" This record has no separate map boundary.")+(d.sourceCode==="YUG"?" Historical joint mission: Serbia and Montenegro share this single observation; no separate national values are available.":"");
+  document.getElementById("msg").textContent=(period==="pre"?"Pre-enforcement observation.":"Post-enforcement observation.")+" Source: parking-data_jun07.csv ("+d.sourceCode+")."+(pct===null?" Percentage change undefined because the baseline is zero.":"")+(mapNames.has(name)?"":" This record has no separate map boundary.")+(d.sourceCode==="YUG"?" Historical joint mission: Serbia and Montenegro share this single observation; no separate national values are available.":"");
 }
 document.getElementById("parkingLayer").onclick=()=>{layer="parking";updateLayerUI();buildLayerTexture()};
 document.getElementById("corruptionLayer").onclick=()=>{layer="corruption";updateLayerUI();buildLayerTexture()};
