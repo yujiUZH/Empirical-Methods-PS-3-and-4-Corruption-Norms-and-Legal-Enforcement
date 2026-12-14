@@ -4,7 +4,8 @@
 #  Evidence from Diplomatic Parking Tickets"
 #
 # Produces all results in our report:
-#   - Table 3, column 1 (negative binomial, the authors' main result)
+#   - Table 3, columns 1, 2, 3 and 5 (negative binomial; column 1 is the
+#     authors' main result, columns 2, 3, 5 are shown on our PS4 website)
 #   - Table 4, columns 5 and 6 (OLS sensitivity tests)
 #   - Figures 2 and 3 (corruption vs. unpaid violations, pre/post)
 #
@@ -118,6 +119,21 @@ cat("Enforcement: implied drop in violations (%) =",
     round(100 * (1 - exp(t3_1$coef["post"])), 1), "\n")
 
 # ------------------------------------------------------------
+# 2b. Table 3, columns 2, 3 and 5 (shown on the PS4 website)
+#     Col 2 adds log GDP per capita, col 3 adds region dummies,
+#     col 5 adds the corruption x post interaction.
+# ------------------------------------------------------------
+t3_2 <- nb_cluster(violations_all ~ corruption + post + staff + lgdppcus, d)
+t3_3 <- nb_cluster(violations_all ~ corruption + post + staff + lgdppcus +
+                     r_africa + r_asia + r_europe + r_middleeast +
+                     r_oceana + r_southamerica, d)
+t3_5 <- nb_cluster(violations_all ~ corruption + post + staff + lgdppcus +
+                     corruption_post, d)
+show(t3_2, "Table 3 - Column (2), negative binomial")
+show(t3_3, "Table 3 - Column (3), negative binomial")
+show(t3_5, "Table 3 - Column (5), negative binomial")
+
+# ------------------------------------------------------------
 # 3. Table 4, columns 5 and 6: OLS sensitivity tests
 #    Column 5 uses annualised counts; column 6 uses total counts.
 # ------------------------------------------------------------
@@ -127,6 +143,9 @@ show(t4_5, "Table 4 - Column (5), OLS")
 show(t4_6, "Table 4 - Column (6), OLS")
 
 write.csv(rbind(export(t3_1, "T3 col 1 (NB)"),
+                export(t3_2, "T3 col 2 (NB)"),
+                export(t3_3, "T3 col 3 (NB)"),
+                export(t3_5, "T3 col 5 (NB)"),
                 export(t4_5, "T4 col 5 (OLS)"),
                 export(t4_6, "T4 col 6 (OLS)")),
           "out/main_results.csv", row.names = FALSE)
@@ -158,3 +177,6 @@ invisible(dev.off())
 
 cat("\nQuadratic fit, Figure 2 (pre):\n");  print(round(coef(q2), 3))
 cat("Quadratic fit, Figure 3 (post):\n"); print(round(coef(q3), 3))
+
+# Note: Figure 1 of the paper (monthly violations over time) needs monthly
+# data and cannot be reconstructed from this country-level CSV.
